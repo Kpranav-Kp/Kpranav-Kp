@@ -1,6 +1,6 @@
 {
   "generated": "Nov 2026",
-  "generated_iso": "2026-11-23T17:46:15Z",
+  "generated_iso": "2026-11-30T18:49:05Z",
   "languages": [
     {
       "name": "Python",
@@ -70,7 +70,7 @@
     {
       "name": "Docker",
       "percentage": 21.0,
-      "score": 0.847,
+      "score": 0.85,
       "level": "Intermediate",
       "level_color": "#38BDF8"
     },
@@ -82,9 +82,9 @@
       "level_color": "#6366F1"
     },
     {
-      "name": "Redis",
+      "name": "Celery",
       "percentage": 20.0,
-      "score": 0.799,
+      "score": 0.8,
       "level": "Intermediate",
       "level_color": "#38BDF8"
     }
@@ -113,9 +113,9 @@
     "current_streak": 0,
     "longest_streak": 9,
     "longest_range": "Feb 20 \u2013 28, 2026",
-    "lines_added": 230954,
-    "lines_deleted": 103638,
-    "total_commits": 327,
+    "lines_added": 230981,
+    "lines_deleted": 103665,
+    "total_commits": 328,
     "commit_frequency": 5.7,
     "peak_hour": "11 PM",
     "peak_day": "Sunday",
@@ -137,11 +137,6 @@
     "repos_count": 11
   },
   "activity": [
-    {
-      "month": "Dec",
-      "commit": 19,
-      "pct": 30
-    },
     {
       "month": "Jan",
       "commit": 5,
@@ -194,8 +189,13 @@
     },
     {
       "month": "Nov",
-      "commit": 3,
-      "pct": 5
+      "commit": 4,
+      "pct": 6
+    },
+    {
+      "month": "Dec",
+      "commit": 0,
+      "pct": 0
     }
   ]
 }
