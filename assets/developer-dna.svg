@@ -119,13 +119,13 @@
           <div class="tg">
     <div class="tc" style="animation: fadeIn 0.5s ease-out 0.1s both;">
       <div class="tca" style="background:#6366F1"></div>
-      <span class="tcn">React</span>
+      <span class="tcn">PostgreSQL</span>
       <span class="tcl" style="color:#6366F1">Advanced</span>
       <div class="tcb"><div class="bar" style="width:26.0%;background:#6366F1;animation-delay:0.4s"></div></div>
     </div>
     <div class="tc" style="animation: fadeIn 0.5s ease-out 0.18s both;">
       <div class="tca" style="background:#6366F1"></div>
-      <span class="tcn">PostgreSQL</span>
+      <span class="tcn">React</span>
       <span class="tcl" style="color:#6366F1">Advanced</span>
       <div class="tcb"><div class="bar" style="width:26.0%;background:#6366F1;animation-delay:0.48s"></div></div>
     </div>
@@ -201,8 +201,8 @@
         </div>
         <div class="ss" style="animation: slideUp 0.5s ease-out 0.39s both">
           <span class="sl">Commits / week</span>
-          <span class="sv" style="color:#6366F1">5.7</span>
-          <span class="sd">328 lifetime</span>
+          <span class="sv" style="color:#6366F1">5.6</span>
+          <span class="sd">329 lifetime</span>
         </div>
         <div class="ss" style="animation: slideUp 0.5s ease-out 0.45s both">
           <span class="sl">Peak hours</span>
@@ -213,7 +213,7 @@
         </div>
       </div>
       <div class="footer">
-        <span>Updated Nov 2026</span>
+        <span>Updated Dec 2026</span>
         <span>GitHub Actions · profile-analytics</span>
       </div>
     </div>
